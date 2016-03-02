@@ -2,14 +2,21 @@ Welcome to the Census-Management-System wiki!
 
 #How to use
 
-The system currently features five commands:
+The system currently features these commands:
 
 ##Get the Population Data
 `get` command is used to fetch the population data. After entering the `update` command, you will be prompted to specify the name of the country and a year via the command line interface.
 
 
+
+
 ##Update the Population Data
-`update` command is used to update the population data. After entering the `update` command, you will be prompted to specify the name of the country, a year and the male and female populations via the command line interface.
+`update` command is used to update the population data. After entering the `update` command, you will be prompted to specify the name of the country, a year and the male and female populations via the command line 
+
+**Note:** `update` is only possible if the country is not protected. Read about `setPermission` command.
+
+##Set Update Permission
+Using the `setPermission` command you can lock-down the population data, so it cannot be modified via the `update` command. After entering the `update` command, you will be prompted to enter the name of a country and and the permission status (`0` or `1`).
 
 ##Display as a Chart
 `populationChart` command serves to display a visual representation of the population data of a country in different years. You should specify the name of the country as an argument for this command. 
