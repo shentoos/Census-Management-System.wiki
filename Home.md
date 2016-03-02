@@ -16,7 +16,7 @@ The system currently features five commands:
 Example: `populationChart Bulgaria`
 
 
-##Save Chart as a PDF
+###Save Chart as a PDF
 There are several options to store the chart displayed by `populationChart ` command.
 
 ##Get a Sorted List
