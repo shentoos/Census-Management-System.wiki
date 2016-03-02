@@ -4,22 +4,20 @@ Welcome to the Census-Management-System wiki!
 
 The system currently features four commands:
 
-##Get the population data
+##Get the Population Data
 `get` command is used to fetch the population data. After entering the `update` command, you will be prompted to specify the name of the country and a year via the command line interface.
 
 
-##Update the population data
+##Update the Population Data
 `update` command is used to update the population data. After entering the `update` command, you will be prompted to specify the name of the country, a year and the male and female populations via the command line interface.
 
-##Display as a chart
+##Display as a Chart
 `populationChart` command serves to display a visual representation of the population data of a country in different years. You should specify the name of the country as an argument for this command. 
 Example: `populationChart Bulgaria`
 
 
 ##Save Chart as a PDF
+There are several options to store the chart displayed by `populationChart ` command.
 
-##
-
-update
-population chart
-pdf 
+##Get a Sorted List
+you can use `sort` command to see a sorted list of the countries based on the male or female population in a specify year. After entering the `sort` command. You will be prompted to enter a year and Male or Female as your criterion 
