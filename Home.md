@@ -20,4 +20,4 @@ Example: `populationChart Bulgaria`
 There are several options to store the chart displayed by `populationChart` command. You can select a format via the UI displayed after entering the `populationChart` command.
 
 ##Get a Sorted List
-you can use `sort` command to see a sorted list of the countries based on the male or female population in a specify year. After entering the `sort` command. You will be prompted to enter a year and Male or Female as your criterion 
+you can use `sort` command to see a sorted list of the countries based on the male or female population in a specific year. After entering the `sort` command, you will be prompted to enter a year and Male or Female as your criterion 
