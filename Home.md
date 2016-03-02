@@ -2,7 +2,7 @@ Welcome to the Census-Management-System wiki!
 
 #How to use
 
-The system currently features four commands:
+The system currently features five commands:
 
 ##Get the Population Data
 `get` command is used to fetch the population data. After entering the `update` command, you will be prompted to specify the name of the country and a year via the command line interface.
